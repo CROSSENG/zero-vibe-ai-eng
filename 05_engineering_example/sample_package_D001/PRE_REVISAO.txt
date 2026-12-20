@@ -1,0 +1,9 @@
+[PRE_REVISOR] Pacote: sample_package_D001 | Alvo: 05_engineering_example/beam_check.js
+[CHECK 1/4] Contrato de artefatos (TAREFA, DIFF, TESTE, PROVA) ....... OK
+[CHECK 2/4] Isolamento de território e proteção de testes legados .... OK
+[CHECK 3/4] Execução da suíte contra Oráculo congelado (CALC) ........ PASS (6/6)
+[CHECK 4/4] Mutação adversária de fronteira nas linhas adicionadas:
+  - M01 (linha 46: `<=` -> `<`) ................................. KILLED
+  - M02 (linha 47: `<=` -> `<`) ................................. KILLED
+  - M03 (linha 48: `&&` -> `||`) ................................. KILLED
+[LAUDO] PRE_REVISAO: VERDE (3/3 mutantes mortos — liberado para Juiz Cego REV)

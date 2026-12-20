@@ -1,0 +1,13 @@
+--- a/05_engineering_example/beam_check.js
++++ b/05_engineering_example/beam_check.js
+@@ -42,6 +42,9 @@
+   const deflectionLimit = L / deflectionLimitRatio;
+   const deflectionRatio = deflectionMax / deflectionLimit;
+ 
++  const elsOk = deflectionMax <= deflectionLimit;
++  const eluOk = stressRatio <= 1.0;
++  const approved = eluOk && elsOk;
++
+   return {
+     momentMax,
+     stressMax,
